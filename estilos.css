@@ -1,0 +1,176 @@
+
+body {
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222222;
+}
+
+
+.hoja-wiki {
+    max-width: 850px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 45px 50px;
+    border: 1px solid #cccccc;
+}
+
+.portada {
+    text-align: center;
+    margin-bottom: 45px;
+    padding-top: 15px;
+    padding-bottom: 45px;
+    
+}
+
+.encabezado-logos {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 28px;
+}
+
+.logo-izq
+{
+    width: 120px;
+    height: auto;
+    object-fit: contain;
+}
+.logo-der {
+    width: 90px;
+    height: auto;
+    object-fit: contain;
+}
+
+.portada .institucion {
+    font-family: Arial, sans-serif;
+    font-size: 15pt;
+    font-weight: bold;
+    margin: 0;
+    color: #003b5c;
+    flex: 1;
+}
+
+.portada .facultad,
+.portada .carrera,
+.portada .materia {
+    font-family: Arial, sans-serif;
+    font-size: 13pt;
+    font-weight: bold;
+    margin: 16px 0;
+    color: #003b5c;
+}
+
+.titulo-actividad {
+    margin: 40px 0 35px 0;
+}
+
+.titulo-actividad p {
+    font-family: Arial, sans-serif;
+    font-size: 13pt;
+    margin: 8px 0;
+    text-align: center;
+}
+
+.datos-portada p {
+    font-family: Arial, sans-serif;
+    font-size: 12pt;
+    margin: 8px 0;
+    text-align: center;
+   
+}
+
+
+
+.dato{
+    margin-top: 30px !important;
+    
+    
+}
+
+
+.indice {
+    background-color: #eef3f7;
+    padding: 10px 15px;
+    border: 1px solid #c5d3de;
+    font-size: 11pt;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+
+.titulo-tema {
+    font-family: Arial, sans-serif;
+    font-size: 14pt;
+    font-weight: bold;
+    color: #003b5c;
+    padding-bottom: 4px;
+    margin-top: 30px;
+}
+
+
+.subtema {
+    font-family: Arial, sans-serif;
+    font-size: 12pt;
+    font-weight: bold;
+    margin-top: 18px;
+    margin-bottom: 8px;
+}
+
+
+.texto-normal {
+    font-family: Arial, sans-serif;
+    font-size: 12pt;
+    line-height: 1.5;
+    text-align: justify;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+
+.contenedor-imagen {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.contenedor-imagen img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #dddddd;
+}
+
+
+.pie-imagen {
+    font-family: Arial, sans-serif;
+    font-size: 10pt;
+    color: #444444;
+    margin-top: 6px;
+}
+
+
+.tabla-datos {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+    font-family: Arial, sans-serif;
+    font-size: 12pt;
+}
+
+.tabla-datos th, .tabla-datos td {
+    border: 1px solid #888888;
+    padding: 8px 10px;
+    text-align: left;
+}
+
+.tabla-datos th {
+    background-color: #e6ecf0;
+    font-weight: bold;
+}
+
+
+.sangria-apa {
+    padding-left: 35px;
+    text-indent: -35px;
+}

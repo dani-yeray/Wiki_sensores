@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea 4 - Wiki Sensores</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="hoja-wiki">
+        
+<!-- Portada -->
+        <header class="portada">
+            <div class="encabezado-logos">
+                <img src="img/logo_buap.svg" alt="Logo BUAP" class="logo-izq">
+                <h1 class="institucion">“BENEMÉRITA UNIVERSIDAD AUTÓNOMA DE PUEBLA”</h1>
+                <img src="img/logo_fce.png" alt="Logo FCE" class="logo-der">
+            </div>
+
+            <h2 class="facultad">FACULTAD DE ELECTRÓNICA</h2>
+            <h2 class="carrera">INGENIERÍA EN CIUDADES INTELIGENTES Y SOSTENIBLES</h2>
+            <h2 class="materia">INSTRUMENTACIÓN ELECTRÓNICA AVANZADA</h2>
+
+            <div class="titulo-actividad">
+                <p style="color: #003b5c;"><strong>TAREA 4:</strong></p>
+                <p><strong>WIKI_SENSORES</strong></p>
+            </div>
+
+
+            <div class="datos-portada">
+                <p style="color: #003b5c;"><strong>EQUIPO:</strong></p>
+                <p>NURIA GUADALUPE CAMPOS CORTÉS - 202505801</p>
+                <p>DANIELA YERAY MARTINEZ TLATELPA - 202552057</p>
+                <p>TOMAX CONTRERAS PAULO CESAR - 202534466</p>
+
+                <p class="dato"><strong style="color: #003b5c;">PROFESOR:</strong>
+                    <p> DR. ENRIQUE RAFAEL GARCÍA SÁNCHEZ</p>
+
+                <p class="dato"><strong style="color: #003b5c;">HORARIO DE CLASES:</strong></p></color: #003b5c>
+                <p>LUNES DE 12:00 - 2:00 HRS</p>
+                <p>MIÉRCOLES DE 12:00 - 2:00 HRS</p>
+                <p>VIERNES DE 12:00 - 1:00 HRS</p>
+
+                <p class="dato"><strong style="color: #003b5c;">CICLO ESCOLAR:</strong> 2026</p>
+                <p class="dato"><strong style="color: #003b5c;">PERIODO:</strong> OTOÑO</p>
+                <p class="dato"><strong style="color: #003b5c;">LUGAR:</strong> PUEBLA, PUE.</p>
+                <p class="dato"><strong style="color: #003b5c;">FECHA DE REALIZACIÓN:</strong> 4 DE DICIEMBRE DE 2026</p>
+            </div>
+        </header>
+
+
+        <!-- Introduccion -->
+        <section id="intro">
+            <h2 class="titulo-tema">Introducción</h2>
+            <p class="texto-normal">
+        Un sensor es todo elemento o dispositivo que presenta una propiedad que es sensible hacía una determinada magnitud física, 
+        y cuando esta magnitud se modifica, la propiedad también presenta un cambio en sus características.
+            </p>
+        </section>
+
+        <!-- TEMA 1: 3.2 PRESIÓN -->
+        <section id="tema1">
+            <h2 class="titulo-tema">3.2 Presión: Galgas Extensiométricas</h2>
+
+            <p style="font-family: Arial, sans-serif;font-size: 12pt;line-height: 1.5;text-align: justify;margin-top: 0;margin-bottom: 12px;">
+                Los sensores de galgas extensométricas (también conocidos como “transductores de galgas extensométricas”)
+                pueden medir este cambio de longitud causado por una fuerza externa y convertirlo en una señal eléctrica, 
+                que luego puede convertirse en valores digitales, mostrarse, capturarse y analizarse.</p>
+            
+            <h3 class="subtema">Funcionamiento y Tipo de Sensor</h3>
+            <p class="texto-normal">
+                Una galga extensiométrica es un sensor pasivo de tipo <strong>electromecánico</strong> basado en el efecto piezorresistivo. Consiste en una rejilla metálica muy delgada adherida a una base flexible que se pega sobre la superficie del elemento sometido a esfuerzo. Cuando se aplica presión, el material sufre una deformación mecánica que estira o comprime el hilo conductor de la galga, cambiando su longitud y área transversal, lo que provoca una variación proporcional en su resistencia eléctrica. Generalmente se conectan en un arreglo de Puente de Wheatstone para medir cambios mínimos de voltaje.
+            </p>
+
+            <figure class="contenedor-imagen">
+                
+                <img src="img/galga_extensiometrica.png" alt="Estructura de una galga extensiométrica">
+                <figcaption class="pie-imagen">Figura 1. Partes principales y dirección de deformación de una galga extensiométrica metálica.</figcaption>
+            </figure>
+
+            <h3 class="subtema">Especificaciones Técnicas (Hoja de Datos: Modelo BF350-3AA)</h3>
+            <table class="tabla-datos">
+                <tr>
+                    <th>Parámetro</th>
+                    <th>Especificación</th>
+                </tr>
+                <tr>
+                    <td><strong>Rango de medición</strong></td>
+                    <td>Deformación máxima de ±20,000 µm/m (microstrains)</td>
+                </tr>
+                <tr>
+                    <td><strong>Sensibilidad (Factor de galga)</strong></td>
+                    <td>2.00 ± 1%</td>
+                </tr>
+                <tr>
+                    <td><strong>Error / Tolerancia de resistencia</strong></td>
+                    <td>Resistencia nominal de 350 Ω ± 0.1% (histéresis menor al 0.05%)</td>
+                </tr>
+                <tr>
+                    <td><strong>Tipo de alimentación</strong></td>
+                    <td>Excitación de 3 V a 10 V DC (recomendado 5 V DC en Puente de Wheatstone)</td>
+                </tr>
+                <tr>
+                    <td><strong>Señal de salida</strong></td>
+                    <td>Analógica diferencial en milivoltios (típicamente de 0 a 20 mV según la carga)</td>
+                </tr>
+            </table>
+
+            <h3 class="subtema">Aplicaciones en la Industria</h3>
+            <p class="texto-normal">
+                Se utilizan principalmente en el interior de celdas de carga para básculas industriales de tolvas, en transmisores de presión diferencial para tuberías hidráulicas y en pruebas estructurales de maquinaria pesada para detectar fatiga en vigas o ejes rotatorios.
+            </p>
+        </section>
+
+        <!-- TEMA 2: 3.4 NIVEL -->
+        <section id="tema2">
+            <h2 class="titulo-tema">3.4 Nivel: Medidor de agua ultrasónico</h2>
+
+            <p style="font-family: Arial, sans-serif;font-size: 12pt;line-height: 1.5;text-align: justify;margin-top: 0;margin-bottom: 12px;">
+               El UTG21-BE es un transmisor medidor de nivel ultrasónico sin contacto, ideal para medir niveles de líquidos en entornos industriales. 
+               Su diseño robusto y su tecnología avanzada garantizan mediciones precisas y fiables, incluso en condiciones adversas.</p>
+            
+            
+            <h3 class="subtema">Funcionamiento y Tipo de Sensor</h3>
+            <p class="texto-normal">
+                Es un sensor de tipo <strong>continuo y sin contacto</strong>. 
+                que funciona mediante ondas sonoras de alta frecuencia (ultrasonido) 
+                y el principio de tiempo de vuelo (time-of-flight).
+            </p>
+
+            <figure class="contenedor-imagen">
+                <img src="img/sensor_ultrasonico.jpg" alt="Sensor ultrasónico industrial en tanque">
+                <figcaption class="pie-imagen">Figura 2. Principio de medición por tiempo de vuelo de un sensor ultrasónico en contenedor.</figcaption>
+            </figure>
+
+            <h3 class="subtema">Especificaciones Técnicas (Hoja de Datos: Serie Siemens SITRANS Probe LU)</h3>
+            <table class="tabla-datos">
+                <tr>
+                    <th>Parámetro</th>
+                    <th>Especificación</th>
+                </tr>
+                <tr>
+                    <td><strong>Rango de medición</strong></td>
+                    <td>0-10m / 0-15m / 0-20m</td>
+                </tr>
+                <tr>
+                    <td><strong>Sensibilidad / Resolución</strong></td>
+                    <td>1 mm</td>
+                </tr>
+                <tr>
+                    <td><strong>Error (Exactitud)</strong></td>
+                    <td>± 0.15% del rango medido o ± 6 mm</td>
+                </tr>
+                <tr>
+                    <td><strong>Tipo de alimentación</strong></td>
+                    <td>DC24V / AC220V</td>
+                </tr>
+                <tr>
+                    <td><strong>Señal de salida</strong></td>
+                    <td>Analógica: 4~20 mA</td>
+                </tr>
+            </table>
+
+            <h3 class="subtema">Aplicaciones en la Industria</h3>
+            <p class="texto-normal">
+                Se emplea en plantas de tratamiento de aguas residuales para medir canales abiertos, en silos de almacenamiento de granos o cemento donde el contacto físico dañaría el sensor, y en tanques de sustancias químicas corrosivas.
+            </p>
+        </section>
+
+        <!-- TEMA 3: 3.5 TEMPERATURA -->
+        <section id="tema3">
+            <h2 class="titulo-tema">3.5 Temperatura: Termopar Tipo K</h2>
+
+            <p style="font-family: Arial, sans-serif;font-size: 12pt;line-height: 1.5;text-align: justify;margin-top: 0;margin-bottom: 12px;">
+               Un termopar es un sensor que se usa para medir la temperatura. El termopar es un sensor muy popular debido a su costo relativamente bajo, 
+               intercambiabilidad, amplio intervalo de medición y confiabilidad.</p>
+            
+            
+            <h3 class="subtema">Funcionamiento y Tipo de Sensor</h3>
+            <p class="texto-normal">
+                El termopar es un sensor activo de tipo <strong>termoeléctrico</strong> que funciona bajo el efecto Seebeck. Está fabricado uniendo dos alambres de metales distintos en un extremo llamado junta caliente o de medición (en el Tipo K se usa Cromel y Alumel). Cuando existe una diferencia de temperatura entre la junta caliente y el extremo opuesto conectado al instrumento (junta fría o de referencia), se genera una pequeña fuerza electromotriz (voltaje) proporcional a dicho gradiente térmico.
+            </p>
+
+            <figure class="contenedor-imagen">
+                <img src="img/termopar_k.png" alt="Esquema de un termopar tipo K">
+                <figcaption class="pie-imagen">Figura 3. Unión de metales Cromel-Alumel y conexión a junta de referencia en un termopar Tipo K.</figcaption>
+            </figure>
+
+            <h3 class="subtema">Especificaciones Técnicas (Hoja de Datos: Termopar Tipo K estándar IEC 60584)</h3>
+            <table class="tabla-datos">
+                <tr>
+                    <th>Parámetro</th>
+                    <th>Especificación</th>
+                </tr>
+                <tr>
+                    <td><strong>Rango de medición</strong></td>
+                    <td>-200 °C hasta +1,260 °C (en atmósfera oxidante)</td>
+                </tr>
+                <tr>
+                    <td><strong>Sensibilidad (Coeficiente Seebeck)</strong></td>
+                    <td>Aproximadamente 41 µV/°C</td>
+                </tr>
+                <tr>
+                    <td><strong>Error (Tolerancia Clase 1)</strong></td>
+                    <td>± 1.5 °C (de -40 °C a 375 °C) o ± 0.4% de la lectura (de 375 °C a 1000 °C)</td>
+                </tr>
+                <tr>
+                    <td><strong>Tipo de alimentación</strong></td>
+                    <td>No requiere alimentación externa (sensor autogenerador de voltaje)</td>
+                </tr>
+                <tr>
+                    <td><strong>Señal de salida</strong></td>
+                    <td>Analógica en milivoltios DC (de -5.89 mV a +50.99 mV según tablas NIST)</td>
+                </tr>
+            </table>
+
+            <h3 class="subtema">Aplicaciones en la Industria</h3>
+            <p class="texto-normal">
+                Debido a su amplio rango térmico y bajo costo, es el estándar en hornos de fundición metalúrgica, calderas de generación de vapor, extrusoras de plástico y monitoreo de gases de escape en turbinas.
+            </p>
+        </section>
+
+        <!-- BIBLIOGRAFÍA -->
+        <section id="Referencias">
+            <h2 class="titulo-tema">Bibliografía</h2>
+            <p class="texto-normal sangria-apa">
+                Sensores – Ingeniería mecánica eléctrica. (s. f.). https://virtual.cuautitlan.unam.mx/intar/ime/sensores/
+            </p>
+
+            <p class="texto-normal sangria-apa">
+            Smith, G. M. (2026, 25 noviembre). Cómo Medir la Tensión y la Presión con Sensores de Galgas Extensométricas. Soluciones 
+            de Adquisición de Datos (DAQ). https://dewesoft.com/es/blog/medicion-tension-y-presion
+            </p>
+
+                        <p class="texto-normal sangria-apa">
+            Medidor de nivel de agua ultrasónico ULM21-BE - Tecnometrica. (2026, 25 junio). Equipos de Medición - Tecnometrica México. 
+            https://tecnometrica.com.mx/producto/medidor-de-nivel-ultrasonico-ulm21-be/
+            </p>
+
+                        <p class="texto-normal sangria-apa">
+           Smith, G. M. (2023, 9 febrero). Medición de temperatura con Termopares. Soluciones de Adquisición de Datos (DAQ). 
+           https://dewesoft.com/es/blog/temperatura-medicion-termopar-sensores
+            </p>
+
+            <p class="texto-normal sangria-apa">
+                Creus Solé, A. (2010). <em>Instrumentación industrial</em> (8.ª ed.). Marcombo.
+            </p>
+          
+        </section>
+
+    </div>
+
+</body>
+</html>
